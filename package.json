@@ -1,6 +1,6 @@
 {
   "name": "parse-it",
-  "version": "1.0.11",
+  "version": "1.0.12",
   "description": "Configurable string templating, without separators.",
   "main": "lib/index.js",
   "scripts": {
